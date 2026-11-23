@@ -1,0 +1,45 @@
+
+:root {
+  /* Main backgrounds */
+  --bg-primary: #F4F0E8;
+  --bg-secondary: #FFFFFF;
+  --bg-tertiary: #EAE5DC;
+
+  /* Signature accent */
+  --accent-primary: #E65B2E;
+  --accent-hover: #C94A23;
+
+  /* Typography colors */
+  --text-primary: #171715;
+  --text-secondary: #77736C;
+  --text-muted: #99948B;
+
+  /* Borders */
+  --border-subtle: #D9D1C4;
+  --border-strong: #BDB4A6;
+
+  /* Typography */
+  --font-display: "Space Grotesk", sans-serif;
+  --font-primary: "DM Sans", sans-serif;
+  --font-mono: "IBM Plex Mono", monospace;
+
+  /* Layout */
+  --container-width: 1240px;
+  --navbar-height: 76px;
+
+  /* Spacing */
+  --section-spacing: 140px;
+  --section-spacing-mobile: 85px;
+
+  /* Corners */
+  --radius-small: 4px;
+  --radius-medium: 8px;
+  --radius-large: 14px;
+  --radius-pill: 999px;
+
+  /* Effects */
+  --transition-fast: 180ms ease;
+  --transition-normal: 300ms ease;
+
+  --shadow-soft: 0 12px 35px rgba(23, 23, 21, 0.06);
+}
