@@ -1,4 +1,4 @@
-
+import { Link } from "react-router-dom";
 import { motion } from "framer-motion";
 import {
   ArrowUpRight,
@@ -375,10 +375,9 @@ function Projects() {
             experiment and become a better engineer.
           </p>
 
-          <a href="/contact" className="projects-contact-link">
-            LET'S CONNECT
-            <ArrowUpRight size={19} />
-          </a>
+          <Link to="/contact">
+  Let's Connect
+</Link>
 
           <div className="projects-closing-index">
             <span>LOKESHWARAN P.</span>

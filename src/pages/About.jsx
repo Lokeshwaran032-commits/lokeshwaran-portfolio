@@ -1,4 +1,4 @@
-
+import { Link } from "react-router-dom";
 import { motion } from "framer-motion";
 import {
   ArrowDownRight,
@@ -315,10 +315,9 @@ function About() {
               and more problems to solve.
             </p>
 
-            <a href="/projects" className="about-closing-link">
-              EXPLORE MY WORK
-              <ArrowUpRight size={19} />
-            </a>
+            <Link to="/projects">
+  Explore My Projects
+</Link>
           </div>
         </div>
       </section>

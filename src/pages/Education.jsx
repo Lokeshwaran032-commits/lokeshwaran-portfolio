@@ -1,4 +1,4 @@
-
+import { Link } from "react-router-dom";
 import { motion } from "framer-motion";
 import {
   ArrowUpRight,
@@ -223,13 +223,9 @@ function Education() {
             <span>beginning, not a finish line.</span>
           </h2>
 
-          <a
-            href="/projects"
-            className="education-project-link"
-          >
-            EXPLORE MY PROJECTS
-            <ArrowUpRight size={19} />
-          </a>
+        <Link to="/projects">
+  Explore My Projects
+</Link> 
         </div>
       </section>
 

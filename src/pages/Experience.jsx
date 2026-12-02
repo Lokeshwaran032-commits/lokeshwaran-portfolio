@@ -1,4 +1,4 @@
-
+import { Link } from "react-router-dom";
 import { motion } from "framer-motion";
 import {
   ArrowUpRight,
@@ -277,13 +277,9 @@ function Experience() {
             <span>adds perspective.</span>
           </h2>
 
-          <a
-            href="/projects"
-            className="experience-next-link"
-          >
-            EXPLORE MY PROJECTS
-            <ArrowUpRight size={19} />
-          </a>
+    <Link to="/projects">
+  Explore My Projects
+</Link>
         </div>
       </section>
 
