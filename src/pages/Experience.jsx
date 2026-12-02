@@ -277,8 +277,9 @@ function Experience() {
             <span>adds perspective.</span>
           </h2>
 
-    <Link to="/projects">
+  <Link to="/projects" className="experience-project-link">
   Explore My Projects
+  <ArrowUpRight size={18} />
 </Link>
         </div>
       </section>

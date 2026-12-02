@@ -223,9 +223,10 @@ function Education() {
             <span>beginning, not a finish line.</span>
           </h2>
 
-        <Link to="/projects">
+    <Link to="/projects" className="education-project-link">
   Explore My Projects
-</Link> 
+  <ArrowUpRight size={18} />
+</Link>
         </div>
       </section>
 

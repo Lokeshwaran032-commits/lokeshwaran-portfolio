@@ -328,8 +328,9 @@ function Skills() {
               what I learn.
             </p>
 
-           <Link to="/projects">
+     <Link to="/projects" className="skills-project-link">
   Explore My Projects
+  <ArrowUpRight size={18} />
 </Link>
           </div>
         </div>

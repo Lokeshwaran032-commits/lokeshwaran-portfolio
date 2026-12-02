@@ -314,9 +314,9 @@ function About() {
               I'm just getting started. There's more to learn, more to build
               and more problems to solve.
             </p>
-
-            <Link to="/projects">
+<Link to="/projects" className="about-project-link">
   Explore My Projects
+  <ArrowUpRight size={18} />
 </Link>
           </div>
         </div>
