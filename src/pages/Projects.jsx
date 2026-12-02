@@ -375,8 +375,9 @@ function Projects() {
             experiment and become a better engineer.
           </p>
 
-          <Link to="/contact">
+   <Link to="/contact" className="projects-contact-link">
   Let's Connect
+  <ArrowUpRight size={18} />
 </Link>
 
           <div className="projects-closing-index">
