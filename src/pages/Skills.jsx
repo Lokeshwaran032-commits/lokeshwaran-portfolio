@@ -328,7 +328,7 @@ function Skills() {
               what I learn.
             </p>
 
-     <Link to="/projects" className="skills-project-link">
+     <Link to="/projects" className="skills-closing-link">
   Explore My Projects
   <ArrowUpRight size={18} />
 </Link>
